@@ -1,0 +1,6 @@
+# Personal Finance Manager - Requirements
+# No external libraries needed! Uses Python standard library only.
+# Python 3.7+ required.
+
+# Optional: Uncomment below if you want to add charts (Month 1 Advanced Option)
+# matplotlib==3.8.0
